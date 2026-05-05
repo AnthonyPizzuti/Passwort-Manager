@@ -1,0 +1,40 @@
+name: passwort_manager
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Hier sind die bereinigten Pakete
+  local_auth: ^3.0.1
+  flutter_secure_storage: ^10.0.0
+  provider: ^6.1.5+1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  # Der Assets-Bereich muss aktiviert sein, damit das Tool auf das Bild zugreifen kann
+  assets:
+    - assets/logo.png
+
+# Hier wird das App-Icon konfiguriert
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  # Für Android Adaptive Icons (damit es auf allen Handys gut aussieht):
+  adaptive_icon_background: "#121212" # Hintergrundfarbe (passend zu deiner App)
+  adaptive_icon_foreground: "assets/logo.png" # Dein Logo im Vordergrund
